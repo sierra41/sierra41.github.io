@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
   "android": {
-    "minVersionCode": 14
+    "minVersionCode": 17
   }
 }
