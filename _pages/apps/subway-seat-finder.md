@@ -3,7 +3,7 @@ title: "지하철 빈자리 찾기"
 permalink: /apps/subway-seat-finder/
 layout: single
 author_profile: true
-last_modified_at: 2026-11-06
+last_modified_at: 2026-12-07
 excerpt: "서울 지하철에서 곧 비워질 좌석을 공유하고 확인하는 Android 앱"
 header:
   teaser: /assets/images/apps/subway-seat-finder/icon.png
@@ -71,6 +71,7 @@ toc_label: 목차
 - 부정확한 정보 확인 요청
 - 오늘의 빈자리 목록과 좌석 위치 확인, 좋아요
 - 내 공유 기록 확인과 계정 삭제
+- 내 정보에서 이메일로 문의하기
 
 좌석 정보는 이용자 공유를 바탕으로 하므로 실제 상황과 다를 수 있습니다. 현재는 서울 지하철 중심으로 제공하며, 이동할 때에는 주변 승객과 안전을 먼저 살펴 주세요.
 
@@ -94,16 +95,16 @@ Google 로그인으로 이용하며 Google Play 인앱 업데이트를 제공합
 - 플랫폼: Android 7.0 이상
 - 가격: 무료 · 광고 포함
 - 앱 카테고리: 지도/내비게이션
-- 현재 버전: 1.0.21 (Version Code 36)
-- 스토어 업데이트 날짜: 2026년 11월 5일
-- 프로덕션 게시 확인: 2026년 11월 6일 · 출시율 100%
+- 현재 버전: 1.0.22 (Version Code 37)
+- 스토어 업데이트 날짜: 2026년 11월 27일
+- 프로덕션 게시 확인: 2026년 11월 27일 · 전체 출시
 - 스토어 표시 출시일: 2026년 6월 25일
 - 개발자: sicorp.apps
 - 문의: sicorp.apps@gmail.com
 - 패키지: `com.sicorp.subwayseatfinder`
 - 저장소: [sierra41/subway-seat-share](https://github.com/sierra41/subway-seat-share)
 
-이 페이지의 기능·구조는 **Google Play 프로덕션에 출시된 버전**을 기준으로 정리합니다. 내부 테스트, AAB 빌드, 심사 중 상태는 출시 완료로 계산하지 않습니다. 확인 기준일은 2026년 11월 6일입니다.
+이 페이지의 기능·구조는 **Google Play 프로덕션에 출시된 버전**을 기준으로 정리합니다. 내부 테스트, AAB 빌드, 심사 중 상태는 출시 완료로 계산하지 않습니다. 확인 기준일은 2026년 12월 7일입니다.
 
 ## 데이터 안내
 
@@ -138,7 +139,7 @@ Firebase는 인증에 사용하며 좌석 데이터는 D1에서 관리합니다.
 
 ## 업데이트 기록
 
-버전별 출시일과 변경 사항은 [프로덕션 업데이트 기록](/records/subway-seat-finder-production-updates/)에서 확인할 수 있습니다.
+최신 버전은 [1.0.22 프로덕션 업데이트](/records/subway-seat-finder-1-0-22-production-update/)에서, 1.0.21 이전의 출시일과 변경 사항은 [프로덕션 업데이트 기록](/records/subway-seat-finder-production-updates/)에서 확인할 수 있습니다.
 
 ## 운영 점검 항목
 
