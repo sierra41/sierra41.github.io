@@ -5,6 +5,8 @@ layout: single
 author_profile: true
 image: /assets/images/apps/clean-relief/feature.png
 app_id: clean-relief
+production_version: "1.0.19"
+production_version_code: 22
 document_type: app
 nav_order: 5
 last_modified_at: 2026-12-07T21:30:00+09:00
@@ -68,7 +70,7 @@ toc_label: 목차
 ## 서비스 정보
 
 - 플랫폼: Android
-- 현재 버전: 1.0.19(22)
+- 현재 버전: <span data-production-version="{{ page.production_version }}" data-production-version-code="{{ page.production_version_code }}">{{ page.production_version }} (Version Code {{ page.production_version_code }})</span>
 - 출시 상태: 2026년 11월 12일부터 Google Play 프로덕션에서 제공 중. [앱 설치 페이지](https://play.google.com/store/apps/details?id=com.sicorp.cleanrelief)
 - 출시 지역: 지원 가능한 178개 국가·지역
 - 출시 기록: [클린 릴리프 1.0.19 첫 프로덕션 출시](/records/clean-relief-production-release/)

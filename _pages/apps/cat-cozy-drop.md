@@ -4,6 +4,8 @@ permalink: /apps/cat-cozy-drop/
 layout: single
 author_profile: true
 app_id: cat-cozy-drop
+production_version: "1.0.11"
+production_version_code: 17
 document_type: app
 nav_order: 2
 last_modified_at: 2026-11-12
@@ -21,7 +23,7 @@ toc_label: 목차
 
 ## 현재 출시 상태
 
-- 현재 프로덕션: **1.0.11 (Version Code 17)**
+- 현재 프로덕션: **<span data-production-version="{{ page.production_version }}" data-production-version-code="{{ page.production_version_code }}">{{ page.production_version }} (Version Code {{ page.production_version_code }})</span>**
 - 실제 게시: **2026년 11월 11일 오전 10시 44분(KST)**
 - 출시 범위: **178개 국가·지역, 출시율 100%**
 - [1.0.11 프로덕션 업데이트 기록](/records/cat-cozy-drop-1-0-11-production-release/)

@@ -42,6 +42,8 @@ gallery_tablet:
     alt: "태블릿 열차 선택"
     title: "태블릿 열차 선택"
 app_id: subway-seat-finder
+production_version: "1.0.22"
+production_version_code: 37
 document_type: app
 nav_order: 3
 toc: true
@@ -95,7 +97,7 @@ Google 로그인으로 이용하며 Google Play 인앱 업데이트를 제공합
 - 플랫폼: Android 7.0 이상
 - 가격: 무료 · 광고 포함
 - 앱 카테고리: 지도/내비게이션
-- 현재 버전: 1.0.22 (Version Code 37)
+- 현재 버전: <span data-production-version="{{ page.production_version }}" data-production-version-code="{{ page.production_version_code }}">{{ page.production_version }} (Version Code {{ page.production_version_code }})</span>
 - 스토어 업데이트 날짜: 2026년 11월 27일
 - 프로덕션 게시 확인: 2026년 11월 27일 · 전체 출시
 - 스토어 표시 출시일: 2026년 6월 25일

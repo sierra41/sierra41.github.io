@@ -25,6 +25,8 @@ gallery_phone:
     alt: "그림 제목 정답을 입력하는 힌트 화면"
     title: "그림 제목 힌트"
 app_id: gallery-cats
+production_version: "0.1.11"
+production_version_code: 12
 document_type: app
 nav_order: 6
 ---
@@ -74,7 +76,7 @@ Android 앱은 시작하거나 다시 활성화될 때 최소 지원 버전을 �
 
 ## 서비스와 개발 정보
 
-- 현재 프로덕션 버전: 0.1.11 (Version Code 12)
+- 현재 프로덕션 버전: <span data-production-version="{{ page.production_version }}" data-production-version-code="{{ page.production_version_code }}">{{ page.production_version }} (Version Code {{ page.production_version_code }})</span>
 - 프로덕션 게시: 2026년 11월 10일 11:56 KST · 178개 국가·지역 전체 출시
 - 개발자: sicorp.apps
 - 패키지: `com.sicorp.catmasterpiecefinder`
