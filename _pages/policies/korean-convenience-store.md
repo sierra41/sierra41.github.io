@@ -70,3 +70,5 @@ App: Korean Convenience Store Game (Android, package `com.sicorp.koreanconvenien
 **Children.** The app is intended for ages 13 and up and is not directed at children. Contact us if you believe a child's information was handled improperly.
 
 **Changes.** We update this page when features or data practices change.
+
+앱 정보 / App information: [한국 편의점 게임 · Korean Convenience Store Game](/apps/korean-convenience-store/)
