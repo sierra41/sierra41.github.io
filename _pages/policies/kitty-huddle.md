@@ -22,7 +22,7 @@ author_profile: true
 - 다음에 풀 방 번호, 코인, 연 층, 산 소품과 놓은 자리
 - 마지막 전면 광고 뒤로 깬 방 수
 - 업데이트 확인용 마지막 최소 지원 버전 정책
-- "고양이 친구들" 카드에 보여 줄 마지막 게임 목록
+- "고양이 친구들" 카드에 보여 줄 마지막 게임 목록과 게임 아이콘 이미지
 
 ## 3. 광고 (Google AdMob)
 
@@ -32,7 +32,7 @@ Google의 처리에는 [Google 개인정보처리방침](https://policies.google
 
 ## 4. 업데이트 확인과 게임 소개 목록
 
-앱은 시작하거나 다시 열릴 때 GitHub Pages에 공개된 최소 지원 버전 정책을 HTTPS로 조회하고, 버전 비교는 기기에서 합니다. 편지 아이콘 창의 "고양이 친구들" 카드에 보여 줄 다른 고양이 게임 목록도 같은 곳에서 받습니다. 이 요청들에는 게임 진행 정보나 광고 ID를 넣지 않습니다. 카드의 게임을 누르면 Google Play 스토어가 열리며, 어느 앱에서 왔는지 알 수 있도록 이 앱의 이름이 링크에 들어갑니다. 설치에 따른 보상은 없습니다. 호스팅 제공자인 GitHub는 연결 과정에서 IP 주소, 요청 시각 등 일반 접속 정보를 처리할 수 있으며 [GitHub 개인정보처리방침](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)을 따릅니다.
+앱은 시작하거나 다시 열릴 때 GitHub Pages에 공개된 최소 지원 버전 정책을 HTTPS로 조회하고, 버전 비교는 기기에서 합니다. 편지 아이콘 창의 "고양이 친구들" 카드에 보여 줄 다른 고양이 게임 목록(게임 이름·소개·Play 패키지명)과 게임 아이콘 이미지도 같은 곳에서 받아 기기에 저장합니다. 이 요청들에는 게임 진행 정보나 광고 ID를 넣지 않습니다. 카드의 게임을 누르면 Google Play 스토어가 열리며, 어느 앱에서 왔는지 알 수 있도록 이 앱의 이름이 링크에 들어갑니다. 설치에 따른 보상은 없습니다. 호스팅 제공자인 GitHub는 연결 과정에서 IP 주소, 요청 시각 등 일반 접속 정보를 처리할 수 있으며 [GitHub 개인정보처리방침](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)을 따릅니다.
 
 ## 5. 버그 신고·문의
 
@@ -59,11 +59,11 @@ App: Kitty Huddle (Android, package `com.sicorp.kittyhuddle`)
 
 **What we do not collect.** The app has no accounts, login, purchases, chat, or location, camera or contacts permissions. It never asks for your name, date of birth or email address. The developer runs no server or user database.
 
-**Stored on your device.** Your next room, coins, opened floors, the items you own and where you placed them; the number of rooms cleared since the last interstitial ad; the last update policy; and the last list of games for the "Cat friends" card. None of this is sent to the developer.
+**Stored on your device.** Your next room, coins, opened floors, the items you own and where you placed them; the number of rooms cleared since the last interstitial ad; the last update policy; and the last list of games and their icon images for the "Cat friends" card. None of this is sent to the developer.
 
 **Ads (Google AdMob).** The app uses Google AdMob and the Google UMP SDK for consent. Google may process device and app identifiers such as the advertising ID, IP addresses (which may indicate approximate location), app and ad interactions, and crash and performance diagnostics for advertising, measurement, security and fraud prevention. Where required, Google's consent form appears at launch and you can change your choice later with "Ad privacy choices", behind the envelope icon on the game screen. The game stays fully playable if you decline or no ad is available. Ad content is limited to the Teen (T) rating. Rewarded ads show only when you choose them, and an interstitial ad appears from time to time when you move on to the next room. Google's processing is described in the [Google Privacy Policy](https://policies.google.com/privacy) and [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites). You can reset or delete your advertising ID in Android settings.
 
-**Update checks and game list.** At launch and on return the app fetches a public minimum-version policy from GitHub Pages over HTTPS and compares versions on the device. The list of other cat games shown on the "Cat friends" card, behind the envelope icon, comes from the same place. No game data or advertising ID is included. Tapping a game opens Google Play with this app's name in the link so we can see where visits came from; there is no reward for installing. GitHub may process ordinary connection data such as IP addresses under its [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+**Update checks and game list.** At launch and on return the app fetches a public minimum-version policy from GitHub Pages over HTTPS and compares versions on the device. The list of other cat games shown on the "Cat friends" card, behind the envelope icon (game names, short descriptions and Play package names), and their icon images come from the same place and are saved on the device. No game data or advertising ID is included. Tapping a game opens Google Play with this app's name in the link so we can see where visits came from; there is no reward for installing. GitHub may process ordinary connection data such as IP addresses under its [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 **Bug reports.** "Write email", behind the envelope icon, opens your mail app with the app version, Android version and device model filled in. This information and your email address reach the developer only if you send the message, and are used only to reply and fix problems.
 
