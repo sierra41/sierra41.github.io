@@ -5,9 +5,11 @@ layout: single
 author_profile: true
 image: /assets/images/apps/korean-convenience-store/feature.jpg
 app_id: korean-convenience-store
+production_version: "1.0.0"
+production_version_code: 6
 document_type: app
 nav_order: 7
-last_modified_at: 2026-12-14T23:40:00+09:00
+last_modified_at: 2026-12-16T09:40:00+09:00
 toc: true
 toc_sticky: true
 toc_label: 목차
@@ -16,6 +18,8 @@ toc_label: 목차
 <img src="/assets/images/apps/korean-convenience-store/icon.png" alt="한국 편의점 게임 앱 아이콘" width="96" height="96" style="border-radius: 20px; margin-bottom: 1rem;">
 
 한국 편의점 게임은 동네 편의점 계산대에서 2분짜리 하루 근무를 하는 Android 캐주얼 시뮬레이션 게임입니다. 상품을 스캔해 계산하고, 컵라면에 물을 붓고, 삼각김밥을 데우고, 손님에게 꿀조합을 추천합니다. 번 돈으로 가게를 키울수록 손님이 늘어납니다.
+
+[Google Play에서 설치](https://play.google.com/store/apps/details?id=com.sicorp.koreanconveniencestore)
 
 <figure>
   <img src="/assets/images/apps/korean-convenience-store/feature.jpg" alt="줄무늬 차양이 있는 골목 편의점 그림과 한국 편의점 게임 제목을 담은 홍보 이미지" width="1024" height="500" style="width: 100%; height: auto; border-radius: 12px;">
@@ -93,7 +97,10 @@ lib/
 
 ## 현재 출시 상태
 
-- Google Play 내부 테스트 중입니다(2026-12-14 기준 1.0.0, Version Code 5). Production 공개 전입니다.
+- 현재 버전: <span data-production-version="{{ page.production_version }}" data-production-version-code="{{ page.production_version_code }}">{{ page.production_version }} (Version Code {{ page.production_version_code }})</span>
+- 출시 상태: 2026년 12월 16일부터 Google Play 프로덕션에서 제공 중. [앱 설치 페이지](https://play.google.com/store/apps/details?id=com.sicorp.koreanconveniencestore)
+- 출시 지역: 지원 가능한 178개 국가·지역
+- 출시 기록: [한국 편의점 게임 1.0.0 첫 프로덕션 출시](/records/korean-convenience-store-production-release/)
 
 ## 정책
 
