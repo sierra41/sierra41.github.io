@@ -4,11 +4,11 @@ permalink: /apps/cat-cozy-drop/
 layout: single
 author_profile: true
 app_id: cat-cozy-drop
-production_version: "1.0.11"
-production_version_code: 17
+production_version: "1.1.0"
+production_version_code: 19
 document_type: app
 nav_order: 2
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-18
 toc: true
 toc_sticky: true
 toc_label: 목차
@@ -17,15 +17,16 @@ toc_label: 목차
 고양이방울방울은 Flutter와 Flame 엔진으로 만든 Android용 물리 기반 머지 퍼즐 게임입니다.
 같은 단계의 고양이를 떨어뜨리고 합쳐 더 큰 고양이를 만들며, 최종 단계인 `달잠냥`을 목표로 플레이합니다.
 
-앱은 회원가입, 로그인, 결제, 위치 정보 수집 기능을 제공하지 않으며, 게임 플레이에 필요한 최소한의 로컬 데이터만 사용합니다.
+회원가입, 로그인, 결제 없이 플레이할 수 있습니다. 최고 점수와 게임 진행은 기기에 저장합니다.
 
 [Google Play에서 설치](https://play.google.com/store/apps/details?id=com.sicorp.catbubbles)
 
 ## 현재 출시 상태
 
 - 현재 프로덕션: **<span data-production-version="{{ page.production_version }}" data-production-version-code="{{ page.production_version_code }}">{{ page.production_version }} (Version Code {{ page.production_version_code }})</span>**
-- 실제 게시: **2026년 11월 11일 오전 10시 44분(KST)**
+- 실제 게시: **2026년 12월 18일 오전 8시 59분(KST)**
 - 출시 범위: **178개 국가·지역, 출시율 100%**
+- [1.1.0 프로덕션 업데이트 기록](/records/cat-cozy-drop-1-1-0-production-release/)
 - [1.0.11 프로덕션 업데이트 기록](/records/cat-cozy-drop-1-0-11-production-release/)
 
 ## 주요 기능
@@ -36,13 +37,14 @@ toc_label: 목차
 - 현재 점수 / 최고 점수 표시
 - 다음 고양이 미리보기
 - 콤보 표시
-- 게임 오버 화면
+- 게임 오버 화면의 게임 정보에서 고양이 친구들, 버그 신고·문의 열기
+- 게임 화면의 한국어·영어 전환
 - 달잠냥 생성 감지
 - 달잠냥 생성 횟수 기반 컬렉션 진행도
 - 컬렉션 진행도 로컬 저장
 - 달잠냥 생성 시 반짝이 연출
 - 컬렉션 완성 시 클리어 안내
-- AdMob 배너 / 전면 광고 연동
+- AdMob 배너·전면 광고 및 해당 지역의 광고 동의·개인정보 옵션
 - 시작·복귀 시 최소 지원 버전 확인 및 필요한 경우 Google Play 업데이트 안내
 - Google Play 배포용 AAB 빌드 지원
 
@@ -96,7 +98,7 @@ toc_label: 목차
 
 업데이트 확인 시 GitHub Pages의 공개 HTTPS 정책을 조회하고, 설치 버전 비교는 기기에서 수행합니다. 마지막 유효 정책은 기기에 저장하며 첫 오프라인 실행은 허용합니다. 최고 점수·게임 진행·광고 ID를 정책 요청에 별도로 넣어 보내지 않습니다. 접속 과정에서 호스팅 제공자가 처리할 수 있는 IP·요청 정보는 개인정보처리방침에서 안내합니다.
 
-별도의 자체 서버·회원 데이터베이스는 운영하지 않습니다. 앱의 네트워크 접근은 광고 및 업데이트 정책 조회에 사용됩니다.
+광고 동의가 필요한 지역에서는 동의를 요청하며, 게임 화면이나 게임 정보에서 광고 개인정보 옵션을 다시 열 수 있습니다. 고양이 친구들 목록은 GitHub Pages에서 조회합니다. 문의는 기기의 메일 앱에서 작성할 수 있습니다. 자세한 데이터 처리는 개인정보처리방침에서 확인할 수 있습니다.
 
 ## 사용 기술
 
@@ -128,6 +130,7 @@ lib/
       cat_tier.dart
       game_asset_paths.dart
       game_page.dart
+      game_info_dialog.dart
       game_snapshot.dart
       room_components.dart
 
