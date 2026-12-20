@@ -5,11 +5,11 @@ layout: single
 author_profile: true
 image: /assets/images/apps/clean-relief/feature.png
 app_id: clean-relief
-production_version: "1.0.19"
-production_version_code: 22
+production_version: "1.1.0"
+production_version_code: 32
 document_type: app
 nav_order: 5
-last_modified_at: 2026-12-07T21:30:00+09:00
+last_modified_at: 2026-12-20T23:00:00+09:00
 toc: true
 toc_sticky: true
 toc_label: 목차
@@ -17,7 +17,7 @@ toc_label: 목차
 
 <img src="/assets/images/apps/clean-relief/icon.png" alt="클린 릴리프 앱 아이콘" width="96" height="96" style="border-radius: 20px; margin-bottom: 1rem;">
 
-클린 릴리프(Clean Relief: Cozy Cleaning)는 어질러진 침실과 주방을 하나씩 정리하는 Android 청소 게임입니다. 쓰레기를 치우고 얼룩을 닦으며 아늑한 공간을 만들어 보세요.
+클린 릴리프(Clean Relief: Cozy Cleaning)는 어질러진 침실, 주방, 현관, 욕실, 베란다를 하나씩 정리하는 Android 청소 게임입니다. 쓰레기를 치우고 얼룩을 닦으며 아늑한 공간을 만들어 보세요.
 
 <figure>
   <img src="/assets/images/apps/clean-relief/feature.png" alt="따뜻한 햇살이 비치는 침실과 Clean Relief 로고를 담은 홍보 이미지" width="1024" height="500" style="width: 100%; height: auto; border-radius: 12px;">
@@ -49,10 +49,12 @@ toc_label: 목차
 ## 주요 기능
 
 - 침실과 서랍 속 쓰레기를 쓰레기통으로 옮기고 가구와 바닥의 얼룩 닦기
-- 침실을 마친 뒤 주방에서 이어지는 청소
+- 침실에서 주방, 현관, 욕실, 베란다로 이어지는 다섯 공간 청소
+- 현관·욕실·베란다의 손질 작업 12개: 우산 물기 털기, 웅덩이 밀기, 거울 닦기, 줄눈 솔질, 수건 개기, 빨래 널기 등
 - 이불, 러그, 행주, 발매트를 물 적시기부터 건조까지 단계별로 세탁
 - 주방 싱크대에서 접시를 헹구고 거품을 내어 설거지
-- 청소 대상을 찾는 힌트와 완료한 방 다시하기
+- 세탁과 설거지를 마친 뒤 전후 비교
+- 청소 대상을 찾는 힌트, 완료한 작업 결과 다시 보기와 방 다시하기
 - 기기 내 진행 상황 자동 저장
 - 한국어·영어 지원
 
@@ -62,8 +64,13 @@ toc_label: 목차
 2. 가구와 바닥의 얼룩을 문질러 닦습니다.
 3. 이불과 러그를 세탁하고 침실을 마칩니다.
 4. 주방으로 이동해 찬장과 바닥의 쓰레기, 표면 얼룩을 정리합니다.
-5. 싱크대의 접시를 설거지하고 행주와 발매트를 세탁합니다.
-6. 완료한 방은 다시하기로 처음부터 플레이할 수 있습니다.
+5. 싱크대의 접시를 설거지하고, 행주를 세탁하고, 발매트의 흙물을 밀어냅니다.
+6. 현관에서 우산의 물기를 털어 꽂고, 밑창의 돌을 빼고, 흙 발자국을 닦고, 웅덩이를 배수구로 밉니다.
+7. 욕실에서 거울의 김을 닦고, 타일 줄눈을 솔질하고, 수건을 개고 말아 바구니에 담습니다.
+8. 베란다에서 빨랫줄을 걸고, 빨래를 두드려 물기를 털고, 빨래를 널어 집게로 고정합니다.
+9. 완료한 방은 다시하기로 처음부터 플레이할 수 있습니다.
+
+현관·욕실·베란다는 쓰레기와 얼룩을 먼저 치운 뒤 손질 작업 4개를 진행합니다. 얼룩은 손을 떼지 않고 이어서 문질러 닦습니다.
 
 세탁은 **물 적시기 → 세제 → 솔질 → 헹굼 → 물기 제거 → 건조**의 6단계로 구성했습니다. 설거지는 **먼저 헹구기 → 거품 내기 → 깨끗이 헹구기**의 3단계입니다. 방 사이를 이동하거나 앱을 다시 실행해도 저장된 진행을 복원합니다.
 
@@ -73,7 +80,7 @@ toc_label: 목차
 - 현재 버전: <span data-production-version="{{ page.production_version }}" data-production-version-code="{{ page.production_version_code }}">{{ page.production_version }} (Version Code {{ page.production_version_code }})</span>
 - 출시 상태: 2026년 11월 12일부터 Google Play 프로덕션에서 제공 중. [앱 설치 페이지](https://play.google.com/store/apps/details?id=com.sicorp.cleanrelief)
 - 출시 지역: 지원 가능한 178개 국가·지역
-- 출시 기록: [클린 릴리프 1.0.19 첫 프로덕션 출시](/records/clean-relief-production-release/)
+- 출시 기록: [클린 릴리프 1.1.0 프로덕션 업데이트](/records/clean-relief-1-1-0-production-release/), [클린 릴리프 1.0.19 첫 프로덕션 출시](/records/clean-relief-production-release/)
 - 문의: [sicorp.apps@gmail.com](mailto:sicorp.apps@gmail.com)
 
 - 한국어 이름: 클린 릴리프: 방청소 게임
@@ -103,6 +110,9 @@ toc_label: 목차
 | `lib/kitchen_room.dart`, `lib/kitchen_layout.dart` | 주방 오브젝트와 배치·레이어 구성 |
 | `lib/washing_screen.dart`, `lib/washing_surface.dart` | 세탁 단계와 문지르기·헹굼 표현 |
 | `lib/dishwashing_screen.dart`, `lib/dish_surface.dart` | 접시 설거지 단계와 표면 상태 |
+| `lib/care_room.dart`, `lib/care_tasks.dart`, `lib/care_activity.dart` | 현관·욕실·베란다의 방 구성과 손질 작업 화면 |
+| `lib/stain_rub_area.dart`, `lib/stain_texture.dart` | 다섯 방의 얼룩 표현과 연속 문지르기 |
+| `lib/puddle_flow.dart`, `lib/mirror_surface.dart`, `lib/towel_care.dart` | 웅덩이 밀기, 거울 닦기, 수건 개기·말기 동작 |
 | `lib/progress_store.dart` | 버전이 있는 진행 스냅샷의 로컬 저장·읽기 |
 | `lib/ad_policy.dart` | 방 전체에서 공유하는 힌트 수와 광고 표시 간격 |
 | `lib/admob_gateway.dart` | Google 광고 SDK 초기화·광고 요청·보상 처리 |
@@ -123,7 +133,7 @@ Android 앱은 시작하거나 다시 활성화될 때 공개된 최소 버전 �
 
 회원가입이나 로그인은 필요하지 않습니다. 게임 진행과 설정은 기기에 저장하며 개발자 서버로 전송하지 않습니다.
 
-처음 다음 방으로 이동할 때 전면 광고를 표시할 수 있습니다. 무료 힌트 5회를 모두 사용하면 선택형 보상 광고로 힌트 5회를 충전할 수 있으며, 광고가 준비되지 않아도 게임 진행을 막지 않습니다.
+새 방으로 처음 이동할 때와 방이나 작업을 직접 다시 시작할 때 전면 광고를 표시할 수 있습니다. 이미 가 본 방 사이를 오가거나 완료한 작업의 결과를 다시 볼 때는 광고가 없습니다. 무료 힌트 5회를 모두 사용하면 선택형 보상 광고로 힌트 5회를 충전할 수 있으며, 광고가 준비되지 않아도 게임 진행을 막지 않습니다.
 
 현재 버전에는 연령 확인 절차 없이 모든 사용자를 대상으로 아동 보호 설정, 비맞춤형 광고, G등급 광고 제한을 적용했습니다. Android 광고 ID 접근 권한은 제거했습니다. 실제 광고 제공 여부는 광고 공급 및 Google SDK의 개인정보 보호 설정에 따라 달라집니다.
 
@@ -134,6 +144,8 @@ Google SDK가 처리할 수 있는 정보와 보관·삭제 방법은 [개인정
 1.0.19(22) 출시 준비 과정에서 `flutter analyze`와 관련 테스트 36개가 통과했습니다. AAB의 서명·버전·프로덕션 광고 설정과 광고 ID 권한 제거를 확인했고, 승인된 한국어·영어 스토어 설명과 기기별 스크린샷을 준비했습니다.
 
 같은 AAB를 내부 테스트에 배포한 뒤 프로덕션 심사를 거쳐 2026년 11월 12일 Google Play에 공개했습니다.
+
+1.1.0(32) 업데이트는 `flutter analyze`와 Flutter 테스트 96개가 통과했습니다. AAB의 서명·버전·프로덕션 광고 설정과 광고 ID 권한 제거를 다시 확인했고, 내부 테스트 배포와 프로덕션 심사를 거쳐 공개했습니다.
 
 ## 정책
 
