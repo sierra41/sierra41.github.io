@@ -1,7 +1,7 @@
 ---
 title: "명화에 숨었냥 · Gallery Cats"
 permalink: /apps/cat-masterpiece-finder/
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-20
 layout: single
 author_profile: true
 comments: false
@@ -25,15 +25,15 @@ gallery_phone:
     alt: "그림 제목 정답을 입력하는 힌트 화면"
     title: "그림 제목 힌트"
 app_id: gallery-cats
-production_version: "0.1.11"
-production_version_code: 12
+production_version: "0.1.13"
+production_version_code: 14
 document_type: app
 nav_order: 6
 ---
 
 명화에 숨었냥(Gallery Cats)은 명화 속에 숨어 있는 고양이를 찾는 Android 게임입니다. 붓질과 사물의 경계에 섞인 고양이 윤곽선을 찾아 나만의 작은 미술관을 채워 보세요.
 
-Google Play에서 **0.1.11 (Version Code 12)**을 2026년 11월 10일부터 제공하고 있습니다. [앱 설치 페이지](https://play.google.com/store/apps/details?id=com.sicorp.catmasterpiecefinder)에서 확인할 수 있습니다. 개발 중인 0.1.12는 내부 테스트 버전이며 이 페이지의 출시 버전에 포함하지 않습니다.
+Google Play에서 **0.1.13 (Version Code 14)**을 2026년 11월 24일부터 제공하고 있습니다. [앱 설치 페이지](https://play.google.com/store/apps/details?id=com.sicorp.catmasterpiecefinder)에서 확인할 수 있습니다.
 
 <img src="{{ '/assets/images/apps/cat-masterpiece-finder/app-icon.png' | relative_url }}" alt="명화에 숨었냥 앱 아이콘" width="112" height="112">
 
@@ -41,7 +41,7 @@ Google Play에서 **0.1.11 (Version Code 12)**을 2026년 11월 10일부터 제�
 
 ## 명화 속 고양이 찾기
 
-- 명화 15점에 숨어 있는 고양이 100마리를 찾습니다.
+- 명화 50점에 숨어 있는 고양이 240마리를 찾습니다.
 - 그림 전체를 원래 비율로 보여 주며, 시간제한 없이 천천히 감상할 수 있습니다.
 - 고양이를 찾으면 색칠과 반짝임으로 표시되고, 발견한 고양이들이 화면에 모입니다.
 - 작품을 완성하면 정식 제목과 화가 이름을 확인하고 다음 작품으로 이동할 수 있습니다.
@@ -49,9 +49,11 @@ Google Play에서 **0.1.11 (Version Code 12)**을 2026년 11월 10일부터 제�
 
 ## 힌트와 다시하기
 
-첫 번째 힌트는 그림 제목, 두 번째 힌트는 화가 이름을 맞혀 사용합니다. 한국어와 영어 답안을 지원하며 띄어쓰기와 영문 대소문자는 구분하지 않습니다. 힌트는 아직 찾지 못한 고양이 한 마리의 위치를 잠시 알려 줍니다.
+힌트는 아직 찾지 못한 고양이 한 마리의 위치를 잠시 알려 줍니다. 모든 작품에서 함께 쓰는 무료 힌트 2개로 시작하며, 남은 힌트는 작품을 옮기거나 다시 하거나 앱을 다시 시작해도 유지됩니다.
 
-세 번째 힌트는 선택한 보상형 광고의 보상을 받은 뒤 사용할 수 있습니다. 완료한 작품도 보상형 광고 한 편을 보고 다시 도전할 수 있습니다. 광고를 중간에 닫거나 불러오지 못하면 힌트를 차감하거나 완료 기록을 초기화하지 않습니다.
+힌트를 모두 쓰면 한 개씩 충전합니다. 첫 번째는 현재 그림 제목, 두 번째는 화가 이름을 맞히거나 보상형 광고를 보고 충전하며, 그 뒤로는 보상형 광고를 볼 때마다 충전할 수 있습니다. 한국어와 영어 답안을 지원하며 띄어쓰기와 영문 대소문자는 구분하지 않습니다.
+
+완료한 작품도 보상형 광고 한 편을 보고 다시 도전할 수 있습니다. 광고를 중간에 닫거나 불러오지 못하면 힌트를 충전하거나 완료 기록을 초기화하지 않습니다.
 
 ## 앱 화면
 
@@ -77,13 +79,13 @@ Android 앱은 시작하거나 다시 활성화될 때 최소 지원 버전을 �
 ## 서비스와 개발 정보
 
 - 현재 프로덕션 버전: <span data-production-version="{{ page.production_version }}" data-production-version-code="{{ page.production_version_code }}">{{ page.production_version }} (Version Code {{ page.production_version_code }})</span>
-- 프로덕션 게시: 2026년 11월 10일 11:56 KST · 178개 국가·지역 전체 출시
+- 프로덕션 게시: 2026년 11월 24일 · 최초 출시 2026년 11월 10일 (0.1.11)
 - 개발자: sicorp.apps
 - 패키지: `com.sicorp.catmasterpiecefinder`
 - 기술: Flutter·Dart, `shared_preferences`, Google Mobile Ads·UMP
 - 소스 저장소: `sierra41/cat-masterpiece-finder` (비공개)
 
-이 페이지의 기능과 화면은 **프로덕션 0.1.11**을 기준으로 설명합니다. 개발 중인 0.1.12 (13)은 내부 테스터에게만 제공 중입니다.
+이 페이지의 기능은 **프로덕션 0.1.13**을 기준으로 설명합니다. 출시 이력은 [0.1.13 업데이트 기록](/records/cat-masterpiece-finder-0-1-13-production-update/)과 [첫 출시 기록](/records/cat-masterpiece-finder-production-release/)에 있습니다.
 
 ## 프로그램 구조
 
@@ -91,7 +93,7 @@ Android 앱은 시작하거나 다시 활성화될 때 최소 지원 버전을 �
 Flutter Android 앱
   → 작품·고양이 배치: 앱에 포함된 명화와 좌표 데이터
   → 게임 화면: 전체 그림 표시, 터치 판정, 발견 채색
-  → 기기 저장: 언어·발견·완료 기록
+  → 기기 저장: 언어·발견·완료 기록·공통 힌트 잔량
   → Google Mobile Ads·UMP: 보상형 광고와 동의 처리
   → HTTPS 정적 정책: 최소 지원 버전 확인
 ```
