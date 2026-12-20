@@ -1,4 +1,8 @@
 {
   "schemaVersion": 1,
-  "apps": ["cat-cozy-drop", "gallery-cats"]
+  "apps": [
+    "cat-cozy-drop",
+    "gallery-cats",
+    "cat-nap-spots"
+  ]
 }
