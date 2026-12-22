@@ -7,7 +7,9 @@ image: /assets/images/apps/no-vacancy-hotel/feature.jpg
 app_id: no-vacancy-hotel
 document_type: app
 nav_order: 10
-last_modified_at: 2026-12-22T16:00:00+09:00
+production_version: "1.0.0"
+production_version_code: 22
+last_modified_at: 2026-12-22T20:00:00+09:00
 toc: true
 toc_sticky: true
 toc_label: 목차
@@ -92,7 +94,10 @@ lib/
 
 ## 현재 출시 상태
 
-- 출시 상태: 출시 준비 중입니다. 아직 Google Play에 공개되지 않았습니다.
+- 현재 버전: <span data-production-version="{{ page.production_version }}" data-production-version-code="{{ page.production_version_code }}">{{ page.production_version }} (Version Code {{ page.production_version_code }})</span>
+- 출시 상태: 2026년 12월 22일부터 Google Play 프로덕션에서 제공 중. [앱 설치 페이지](https://play.google.com/store/apps/details?id=com.sicorp.novacancyhotel)
+- 출시 지역: 지원 가능한 178개 국가·지역
+- 출시 기록: [만실 호텔 1.0.0 첫 프로덕션 출시](/records/no-vacancy-hotel-production-release/)
 
 ## 정책
 
