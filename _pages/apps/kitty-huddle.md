@@ -7,8 +7,9 @@ image: /assets/images/apps/kitty-huddle/feature.jpg
 app_id: kitty-huddle
 document_type: app
 nav_order: 8
-
-last_modified_at: 2026-12-14T23:30:00+09:00
+production_version: "1.0.0"
+production_version_code: 9
+last_modified_at: 2026-12-23T12:00:00+09:00
 toc: true
 toc_sticky: true
 toc_label: 목차
@@ -91,7 +92,10 @@ lib/
 
 ## 현재 출시 상태
 
-- 첫 출시 1.0.0을 준비하고 있습니다(2026-12-16 기준 Google Play 내부 테스트 중). Production 공개 전입니다.
+- 현재 버전: <span data-production-version="{{ page.production_version }}" data-production-version-code="{{ page.production_version_code }}">{{ page.production_version }} (Version Code {{ page.production_version_code }})</span>
+- 출시 상태: 2026년 12월 22일부터 Google Play 프로덕션에서 제공 중. [앱 설치 페이지](https://play.google.com/store/apps/details?id=com.sicorp.kittyhuddle)
+- 출시 지역: 지원 가능한 178개 국가·지역
+- 출시 기록: [옹기종냥 1.0.0 첫 프로덕션 출시](/records/kitty-huddle-production-release/)
 
 ## 정책
 
