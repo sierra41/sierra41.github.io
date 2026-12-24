@@ -7,7 +7,9 @@ image: /assets/images/apps/nyang-screw/feature.jpg
 app_id: nyang-screw
 document_type: app
 nav_order: 11
-last_modified_at: 2026-12-24T12:00:00+09:00
+production_version: "1.0.0"
+production_version_code: 28
+last_modified_at: 2026-12-25T01:00:00+09:00
 toc: true
 toc_sticky: true
 toc_label: 목차
@@ -93,7 +95,10 @@ Assets/Scripts/
 
 ## 현재 출시 상태
 
-- 출시 상태: Google Play 출시 준비 중 (2026-12-24 기준 내부 테스트 단계, 아직 공개 전)
+- 현재 버전: <span data-production-version="{{ page.production_version }}" data-production-version-code="{{ page.production_version_code }}">{{ page.production_version }} (Version Code {{ page.production_version_code }})</span>
+- 출시 상태: 2026년 12월 24일부터 Google Play 프로덕션에서 제공 중. [앱 설치 페이지](https://play.google.com/store/apps/details?id=com.sicorp.nyangscrew)
+- 출시 지역: 지원 가능한 178개 국가·지역
+- 출시 기록: [나사 풀어냥 1.0.0 첫 프로덕션 출시](/records/nyang-screw-production-release/)
 
 ## 정책
 
