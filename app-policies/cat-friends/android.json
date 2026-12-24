@@ -4,6 +4,20 @@
     "cat-cozy-drop",
     "gallery-cats",
     "cat-nap-spots",
-    "kitty-huddle"
-  ]
+    "kitty-huddle",
+    "nyang-screw"
+  ],
+  "info": {
+    "nyang-screw": {
+      "package": "com.sicorp.nyangscrew",
+      "name": {
+        "ko": "나사 풀어냥",
+        "en": "Screw Paws"
+      },
+      "tagline": {
+        "ko": "나사를 풀어 고양이 방을 꾸미는 3D 퍼즐",
+        "en": "Unscrew 3D toys and decorate cat rooms"
+      }
+    }
+  }
 }
