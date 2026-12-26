@@ -7,7 +7,7 @@ author_profile: true
 ---
 
 나사 풀어냥 개인정보처리방침
-시행일: 2026-12-24
+시행일: 2026-12-26
 운영자: SICORP · 문의: sicorp.apps@gmail.com
 대상 앱: 나사 풀어냥 (Android, 패키지 `com.sicorp.nyangscrew`)
 
@@ -20,7 +20,8 @@ author_profile: true
 게임 진행을 위해 다음 정보를 사용자의 기기 안에 저장하며 개발자에게 전송하지 않습니다.
 
 - 깬 판과 다음에 풀 판, 모은 소품, 열린 챕터, 방에 놓은 소품의 자리
-- 가진 망치 수
+- 가진 망치·되돌리기·힌트 수
+- 최근 14일 안에 판을 깬 날짜와 이어서 한 날 수, 가진 고양이 밥과 방에 놓은 밥
 - 효과음·진동·언어 설정
 - 업데이트 확인용 마지막 최소 지원 버전 정책
 - "고양이 친구들" 카드에 보여 줄 마지막 게임 목록과 게임 아이콘 이미지
@@ -54,13 +55,13 @@ Google의 처리에는 [Google 개인정보처리방침](https://policies.google
 ---
 
 Screw Paws Privacy Policy
-Effective: 2026-12-24
+Effective: 2026-12-26
 Operator: SICORP · Contact: sicorp.apps@gmail.com
 App: Screw Paws (Android, package `com.sicorp.nyangscrew`)
 
 **What we do not collect.** The app has no accounts, login, purchases, chat, or location, camera or contacts permissions. It never asks for your name, date of birth or email address. The developer runs no server or user database.
 
-**Stored on your device.** The levels you cleared and your next level, the items you collected, opened chapters and where you placed items in rooms; the number of hammers you hold; your sound, vibration and language settings; the last update policy; and the last list of games and their icon images for the "Cat friends" card. None of this is sent to the developer.
+**Stored on your device.** The levels you cleared and your next level, the items you collected, opened chapters and where you placed items in rooms; the hammers, undos and hints you hold; the dates within the last 14 days on which you cleared a level, your streak, and the cat food you hold or placed in rooms; your sound, vibration and language settings; the last update policy; and the last list of games and their icon images for the "Cat friends" card. None of this is sent to the developer.
 
 **Ads (Google AdMob).** The app uses Google AdMob and the Google UMP SDK for consent. Google may process device and app identifiers such as the advertising ID, IP addresses (which may indicate approximate location), app and ad interactions, and crash and performance diagnostics for advertising, measurement, security and fraud prevention. Where required, Google's consent form appears at launch and you can change your choice later with "Ad privacy choices" on the settings screen. The game stays fully playable if you decline or no ad is available. Ad content is limited to the Teen (T) rating. Rewarded ads show only when you choose them. An interstitial ad appears every five levels when you move on to the next level, and is skipped for 7 minutes after you watch a rewarded ad. Google's processing is described in the [Google Privacy Policy](https://policies.google.com/privacy) and [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites). You can reset or delete your advertising ID in Android settings.
 

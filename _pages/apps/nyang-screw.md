@@ -7,9 +7,9 @@ image: /assets/images/apps/nyang-screw/feature.jpg
 app_id: nyang-screw
 document_type: app
 nav_order: 11
-production_version: "1.0.1"
-production_version_code: 29
-last_modified_at: 2026-12-25T22:40:00+09:00
+production_version: "1.1.0"
+production_version_code: 39
+last_modified_at: 2026-12-26T22:00:00+09:00
 toc: true
 toc_sticky: true
 toc_label: 목차
@@ -44,6 +44,10 @@ toc_label: 목차
     <a href="/assets/images/apps/nyang-screw/market.jpg"><img src="/assets/images/apps/nyang-screw/market.jpg" alt="시장에 소품을 놓자 고양이들이 놀러 온 화면" loading="lazy" style="display: block; width: 100%; max-width: 280px; height: auto; margin: 0 auto; border-radius: 12px;"></a>
     <figcaption>고양이가 모이는 열 곳</figcaption>
   </figure>
+  <figure style="margin: 0;">
+    <a href="/assets/images/apps/nyang-screw/meal.jpg"><img src="/assets/images/apps/nyang-screw/meal.jpg" alt="방에 놓은 생선 접시 둘레에 고양이들이 모여 먹는 화면" loading="lazy" style="display: block; width: 100%; max-width: 280px; height: auto; margin: 0 auto; border-radius: 12px;"></a>
+    <figcaption>고양이 밥 주기</figcaption>
+  </figure>
 </div>
 
 ## 주요 기능과 플레이 방법
@@ -53,9 +57,12 @@ toc_label: 목차
 - 나사가 다 빠진 조각은 떨어지고, 가려져 있던 나사가 드러납니다.
 - 나사를 모두 상자에 담으면 클리어, 나사함이 꽉 차면 실패입니다.
 - 더 풀 수 없는 상태가 되면 알려 주고, 풀 수 있던 지점으로 되감습니다.
-- 되돌리기, 힌트, 망치(맨 위 조각 부수기)를 쓸 수 있습니다.
+- 되돌리기, 힌트, 망치(조각 부수기, 아래에 깔린 조각도 가능)를 쓸 수 있습니다. 망치는 10판마다 하나씩 받습니다.
+- 나사함은 4칸으로 시작합니다. 사흘 이상 이어서 하루 한 판을 깨면 이어지는 동안 한 칸이 늘어납니다.
 - 챕터는 열 곳이고 한 곳에 소품 15가지가 있습니다. 15가지를 다 모으면 다음 챕터가 열립니다.
 - 모은 소품을 방에 놓으면 고양이 손님이 찾아옵니다. 고양이는 모두 30마리입니다.
+- 그날 첫 판을 깨면 고양이 밥(사료·생선·특식 캔 중 하나)을 받습니다. 방에 놓으면 고양이들이 모여 먹고, 놓은 밥은 끌어서 옮길 수 있습니다.
+- 월요일에는 망치, 수요일에는 되돌리기, 토요일에는 힌트를 그날 첫 판을 깰 때 하나 더 받습니다.
 
 ## 서비스 정보
 
@@ -85,6 +92,8 @@ Assets/Scripts/
   Toys*.cs         소품 150종과 미리 만든 판 읽기
   Chapters/        챕터 열 곳, 지도 화면
   RoomView.cs      방 꾸미기와 고양이 손님
+  RoomFood.cs      고양이 밥
+  Daily.cs         출석과 요일 선물
   ScrewGame3D.cs   게임 화면과 입력
   Ads.cs           광고 위치·빈도 규칙과 AdMob 연동
   L.cs             한국어·영어 문구
@@ -98,7 +107,8 @@ Assets/Scripts/
 - 현재 버전: <span data-production-version="{{ page.production_version }}" data-production-version-code="{{ page.production_version_code }}">{{ page.production_version }} (Version Code {{ page.production_version_code }})</span>
 - 출시 상태: 2026년 12월 24일부터 Google Play 프로덕션에서 제공 중. [앱 설치 페이지](https://play.google.com/store/apps/details?id=com.sicorp.nyangscrew)
 - 출시 지역: 지원 가능한 178개 국가·지역
-- 최근 업데이트: [나사 풀어냥 1.0.1 프로덕션 업데이트](/records/nyang-screw-1-0-1-production-update/) (2026년 12월 25일)
+- 최근 업데이트: [나사 풀어냥 1.1.0 프로덕션 업데이트](/records/nyang-screw-1-1-0-production-update/) (2026년 12월 26일)
+- 이전 업데이트: [나사 풀어냥 1.0.1 프로덕션 업데이트](/records/nyang-screw-1-0-1-production-update/) (2026년 12월 25일)
 - 출시 기록: [나사 풀어냥 1.0.0 첫 프로덕션 출시](/records/nyang-screw-production-release/)
 
 ## 정책
