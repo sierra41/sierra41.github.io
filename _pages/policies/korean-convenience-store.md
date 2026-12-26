@@ -6,7 +6,7 @@ author_profile: true
 ---
 
 한국 편의점 게임 개인정보처리방침
-시행일: 2026-12-16
+시행일: 2026-12-26
 운영자: SICORP · 문의: sicorp.apps@gmail.com
 대상 앱: 한국 편의점 게임 (Android, 패키지 `com.sicorp.koreanconveniencestore`)
 
@@ -18,7 +18,8 @@ author_profile: true
 
 게임 진행을 위해 다음 정보를 사용자의 기기 안에만 저장하며 개발자에게 전송하지 않습니다.
 
-- 근무 일차, 모은 돈, 평판, 가게 설비(상품·매대 칸·전자레인지 등), 발견한 꿀조합, 누적 기록
+- 근무 일차, 모은 돈, 평판, 연 지점과 지점별 가게 설비(상품·매대 칸·전자레인지 등), 발견한 꿀조합, 누적 기록
+- 출근 달력에 표시하는 근무 날짜와 상여금 지급 기록
 - 언어·효과음·진동 설정, 이미 본 첫 안내 목록, 마지막 전면 광고 일차
 - 업데이트 확인용 마지막 최소 지원 버전 정책
 
@@ -51,13 +52,13 @@ Google의 처리에는 [Google 개인정보처리방침](https://policies.google
 ---
 
 Korean Convenience Store Game Privacy Policy
-Effective: 2026-12-16
+Effective: 2026-12-26
 Operator: SICORP · Contact: sicorp.apps@gmail.com
 App: Korean Convenience Store Game (Android, package `com.sicorp.koreanconveniencestore`)
 
 **What we do not collect.** The app has no accounts, login, purchases, chat, or location, camera or contacts permissions. It never asks for your name, date of birth or email address. The developer runs no server or user database.
 
-**Stored on your device only.** Day, savings, rating, store upgrades, discovered combos and totals; language, sound and vibration settings; which first-time tips you have seen; the day of the last interstitial ad; and the last update policy. None of this is sent to the developer.
+**Stored on your device only.** Day, savings, rating, opened branches and the upgrades of each, discovered combos and totals; the dates you finished a shift and the bonuses paid, for the attendance calendar; language, sound and vibration settings; which first-time tips you have seen; the day of the last interstitial ad; and the last update policy. None of this is sent to the developer.
 
 **Ads (Google AdMob).** The app uses Google AdMob and the Google UMP SDK for consent. Google may process device and app identifiers such as the advertising ID, IP addresses (which may indicate approximate location), app and ad interactions, and crash and performance diagnostics for advertising, measurement, security and fraud prevention. Where required, Google's consent form appears at launch and you can change your choice later under "Ad privacy settings" in Settings; the game stays fully playable if you decline or no ad is available. Ad content is limited to the Teen (T) rating. No ads appear during a shift, and rewarded ads show only when you choose them. Google's processing is described in the [Google Privacy Policy](https://policies.google.com/privacy) and [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites). You can reset or delete your advertising ID in Android settings.
 
