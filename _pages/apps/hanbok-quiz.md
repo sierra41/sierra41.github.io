@@ -1,5 +1,5 @@
 ---
-title: "한복 퀴즈 · Dress Up Quiz: Hanbok"
+title: "한복 퀴즈 · Korean Dress Up Quiz: Hanbok"
 permalink: /apps/hanbok-quiz/
 layout: single
 author_profile: true
@@ -62,7 +62,7 @@ toc_label: 목차
 
 ## 서비스 정보
 
-- 앱 이름: 한복 퀴즈 (Dress Up Quiz: Hanbok)
+- 앱 이름: 한복 퀴즈 (Korean Dress Up Quiz: Hanbok)
 - 플랫폼: Android
 - 지원 언어: 한국어·영어
 - 로그인·계정 생성: 없음

@@ -1,5 +1,5 @@
 ---
-title: "한복 퀴즈 개인정보처리방침 / Dress Up Quiz: Hanbok Privacy Policy"
+title: "한복 퀴즈 개인정보처리방침 / Korean Dress Up Quiz: Hanbok Privacy Policy"
 permalink: /policies/hanbok-quiz/
 layout: single
 author_profile: true
@@ -63,10 +63,10 @@ Google의 처리에는 [Google 개인정보처리방침](https://policies.google
 
 ---
 
-Dress Up Quiz: Hanbok Privacy Policy
+Korean Dress Up Quiz: Hanbok Privacy Policy
 Effective: 2026-12-31
 Operator: SICORP · Contact: sicorp.apps@gmail.com
-App: Dress Up Quiz: Hanbok (Android, package `com.sicorp.hanbokquiz`)
+App: Korean Dress Up Quiz: Hanbok (Android, package `com.sicorp.hanbokquiz`)
 
 **What we do not collect.** The app has no accounts, login, purchases, chat, or location, camera or contacts permissions. It never asks for your name, date of birth or email address. The developer runs no server or user database.
 
