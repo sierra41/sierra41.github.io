@@ -3,11 +3,13 @@ title: "한복 퀴즈 · Korean Dress Up Quiz: Hanbok"
 permalink: /apps/hanbok-quiz/
 layout: single
 author_profile: true
-last_modified_at: 2026-12-31T18:30:00+09:00
+last_modified_at: 2026-12-31T22:00:00+09:00
 image: /assets/images/apps/hanbok-quiz/feature.jpg
 app_id: hanbok-quiz
 document_type: app
 nav_order: 13
+production_version: "1.0.0"
+production_version_code: 12
 toc: true
 toc_sticky: true
 toc_label: 목차
@@ -96,7 +98,10 @@ lib/
 
 ## 현재 출시 상태
 
-- 출시 준비 중입니다. 아직 Google Play에 공개되지 않았습니다.
+- 현재 버전: <span data-production-version="{{ page.production_version }}" data-production-version-code="{{ page.production_version_code }}">{{ page.production_version }} (Version Code {{ page.production_version_code }})</span>
+- 출시 상태: 2026년 12월 31일부터 Google Play 프로덕션에서 제공 중. [앱 설치 페이지](https://play.google.com/store/apps/details?id=com.sicorp.hanbokquiz)
+- 출시 지역: 지원 가능한 178개 국가·지역
+- 출시 기록: [한복 퀴즈 1.0.0 첫 프로덕션 출시](/records/hanbok-quiz-production-release/)
 
 ## 정책
 
