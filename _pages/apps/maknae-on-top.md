@@ -3,11 +3,13 @@ title: "막내온탑 · Maknae On Top"
 permalink: /apps/maknae-on-top/
 layout: single
 author_profile: true
-last_modified_at: 2026-12-31T18:10:00+09:00
+last_modified_at: 2027-01-01T02:45:00+09:00
 image: /assets/images/apps/maknae-on-top/feature.jpg
 app_id: maknae-on-top
 document_type: app
 nav_order: 12
+production_version: "1.0.0"
+production_version_code: 13
 toc: true
 toc_sticky: true
 toc_label: 목차
@@ -61,7 +63,7 @@ toc_label: 목차
 - 로그인·계정 생성: 없음
 - 결제: 없음 · 가격: 무료
 - 광고: 선택형 보상형 광고(체력이 낮을 때 홍삼, 장면 다시 하기. 각각 하루 한 번), 첫 사흘이 지난 뒤 이틀에 한 번 하루 정산 후 전면 광고
-- 대상 연령: 13세 이상
+- 대상 연령: 16세 이상
 - 문의: sicorp.apps@gmail.com (설정의 "버그 신고와 문의")
 - 패키지명: `com.sicorp.maknaeontop`
 
@@ -87,7 +89,10 @@ lib/
 
 ## 현재 출시 상태
 
-- 출시 준비 중입니다. 아직 Google Play에 공개되지 않았습니다.
+- 현재 버전: <span data-production-version="{{ page.production_version }}" data-production-version-code="{{ page.production_version_code }}">{{ page.production_version }} (Version Code {{ page.production_version_code }})</span>
+- 출시 상태: 2026년 12월 31일부터 Google Play 프로덕션에서 제공 중. [앱 설치 페이지](https://play.google.com/store/apps/details?id=com.sicorp.maknaeontop)
+- 출시 지역: 지원 가능한 178개 국가·지역
+- 출시 기록: [막내온탑 1.0.0 첫 프로덕션 출시](/records/maknae-on-top-production-release/)
 
 ## 정책
 
