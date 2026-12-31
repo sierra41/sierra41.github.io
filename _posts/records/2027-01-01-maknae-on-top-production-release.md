@@ -1,6 +1,6 @@
 ---
 title: "막내온탑 1.0.0 첫 프로덕션 출시"
-date: 2027-01-01
+date: 2027-01-01T07:00:00+09:00
 categories: [Records]
 app_id: maknae-on-top
 permalink: /records/maknae-on-top-production-release/
