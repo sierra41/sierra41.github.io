@@ -54,7 +54,7 @@ Google의 처리에는 [Google 개인정보처리방침](https://policies.google
 
 ## 8. 아동
 
-이 앱은 13세 이상을 대상으로 하며 아동을 주요 대상으로 만들지 않았습니다. 아동의 정보가 부적절하게 처리되었다고 생각되면 문의처로 알려 주세요.
+이 앱은 16세 이상을 대상으로 하며 아동을 주요 대상으로 만들지 않았습니다. 아동의 정보가 부적절하게 처리되었다고 생각되면 문의처로 알려 주세요.
 
 ## 9. 변경
 
@@ -81,6 +81,6 @@ App: Maknae On Top (Android, package `com.sicorp.maknaeontop`)
 
 **Retention and deletion.** Uninstalling the app or clearing its storage in Android settings deletes the game data from the device. If Android backup is on, game data may be included in your own Google account backup and restored when you reinstall. Data processed by Google and GitHub follows their policies; requests may also be sent to the contact above. Support emails are kept only as long as needed.
 
-**Children.** The app is intended for ages 13 and up and is not directed at children. Contact us if you believe a child's information was handled improperly.
+**Children.** The app is intended for ages 16 and up and is not directed at children. Contact us if you believe a child's information was handled improperly.
 
 **Changes.** We update this page when features or data practices change.
